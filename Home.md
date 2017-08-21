@@ -11,3 +11,8 @@ M = Multiplication
 
 A = Addition
 S = Subtraction
+
+Example=
+
+Math.pow(2,4) / 2 + 1 - 5 (2 * 12);
+28
