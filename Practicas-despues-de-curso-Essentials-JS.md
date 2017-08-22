@@ -1,5 +1,5 @@
 1. B O DM AS
 1. Insercion, borrar, acomodar elementos en un Array u objeto (Lectura 17 y 18).
 1. Escalabe una funcion con otro y como llamarlas, lectura 19 
-1. **Mas que practicar, volver a ver lectura 20. Es sobre memory hoisting, como lee javascript y es basico para la correcta sintaxys**
+1. **Mas que practicar, volver a ver lectura 20. Es sobre memory hoisting, como lee javascript y es basico para la correcta sintaxys y la logica de lectura de procesos**
 
