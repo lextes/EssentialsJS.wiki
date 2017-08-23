@@ -5,4 +5,5 @@
 1. inferred and global scope, practicar esta lectura 22
 1. Lectura 27, practicar comparison operators, solo practica
 1. Lectura 32, manejo de "document", getElementById, tag... **DOM**
+1. Lectura 33, el meetodo HTML para concatenar parrafos, eso hay que practicar
 
