@@ -7,5 +7,5 @@
 1. Lectura 32, manejo de "document", getElementById, tag... **DOM**
 1. Lectura 33, el metodo HTML para concatenar parrafos, eso hay que practicar (innerText, innerHTML, outerText)
 1. Lectura 34, style bajo JS Muy bueno, efectos directos y manipulacion DOM
-1. Lectura 35: Modificacion del DOM desde la consola
+1. Lectura 35: Modificacion del DOM desde la consola (insercion de estilos, tamanios, colores, background)
 
