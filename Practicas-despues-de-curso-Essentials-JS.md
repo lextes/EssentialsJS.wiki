@@ -8,4 +8,5 @@
 1. Lectura 33, el metodo HTML para concatenar parrafos, eso hay que practicar (innerText, innerHTML, outerText)
 1. Lectura 34, style bajo JS Muy bueno, efectos directos y manipulacion DOM
 1. Lectura 35: Modificacion del DOM desde la consola (insercion de estilos, tamanios, colores, background)
+1. Lectura 36: Eventos, SUPER UTIL, ejemplo de onclick.
 
