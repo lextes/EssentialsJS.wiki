@@ -4,5 +4,5 @@
 1. **Mas que practicar, volver a ver lectura 20. Es sobre memory hoisting, como lee javascript la correcta sintaxys y la logica de lectura de sus procesos. Para mi basico, este es uno de mis peores problemas**
 1. inferred and global scope, practicar esta lectura 22
 1. Lectura 27, practicar comparison operators, solo practica
-1. Lectura 32, manejo de "document", getElementById, tag... DOM
+1. Lectura 32, manejo de "document", getElementById, tag... **DOM**
 
